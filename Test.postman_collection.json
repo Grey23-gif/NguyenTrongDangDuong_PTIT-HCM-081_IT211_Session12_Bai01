@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "a1ee2dee-fb44-42c8-993f-670a3464cf72",
+    "name": "Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55182462",
+    "_collection_link": "https://go.postman.co/collection/55182462-a1ee2dee-fb44-42c8-993f-670a3464cf72?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Post",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Put",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
